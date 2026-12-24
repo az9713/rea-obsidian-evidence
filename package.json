@@ -14,7 +14,7 @@
   "devDependencies": {
     "@types/node": "22.19.15",
     "esbuild": "0.28.2",
-    "linkedom": "0.18.12",
+    "linkedom": "0.18.15",
     "obsidian": "1.14.4",
     "playwright": "1.58.2",
     "typescript": "7.0.2"
